@@ -444,7 +444,6 @@ text = "main menu"
 
 [node name="death panel" type="Panel" parent="CanvasLayer" unique_id=2139688917]
 process_mode = 3
-visible = false
 offset_left = 153.0
 offset_top = 105.0
 offset_right = 1850.0

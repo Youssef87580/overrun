@@ -21,5 +21,5 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 		body.repel(sign)
 		if Gamemanager.lives <= 0:
 			await get_tree().create_timer(2).timeout
-			collision_shape.set_deferred("disabled", false)
+			collision_shape.set_deferred("disabled", false) 
 			area2d_collision.set_deferred("disabled", false)

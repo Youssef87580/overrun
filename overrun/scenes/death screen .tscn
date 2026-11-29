@@ -1,0 +1,139 @@
+[gd_scene format=3 uid="uid://cyjabjj4onj37"]
+
+[ext_resource type="Script" uid="uid://bcjm88n2gm7p" path="res://scripts/death_screen_.gd" id="1_crpbr"]
+[ext_resource type="Texture2D" uid="uid://cnigboqdce7in" path="res://assets/death screen-Sheet.png" id="1_ygn8p"]
+[ext_resource type="FontFile" uid="uid://djwlv3y6q6dkn" path="res://fonts/PressStart2P-Regular.ttf" id="2_gs1er"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_crpbr"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.16470589, 0.101960786, 0.101960786, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.76862746, 0.627451, 0.20784314, 1)
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5iddo"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.101960786, 0.05882353, 0.05882353, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.627451, 0.5019608, 0.1254902, 1)
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3538q"]
+bg_color = Color(0.22745098, 0.16470589, 0.16470589, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.8784314, 0.7529412, 0.3137255, 1)
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u7fbn"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.16470589, 0.101960786, 0.101960786, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.76862746, 0.627451, 0.20784314, 1)
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0lalo"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.101960786, 0.05882353, 0.05882353, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.627451, 0.5019608, 0.1254902, 1)
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m583f"]
+bg_color = Color(0.22745098, 0.16470589, 0.16470589, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.8784314, 0.7529412, 0.3137255, 1)
+corner_detail = 5
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1791374448]
+script = ExtResource("1_crpbr")
+
+[node name="texturerect" type="TextureRect" parent="." unique_id=434404349]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ygn8p")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1243228982]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=226282930]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=715234408]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("2_gs1er")
+theme_override_font_sizes/font_size = 90
+text = "  YOU DIED "
+horizontal_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer" unique_id=1028281692]
+custom_minimum_size = Vector2(60, 200)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=157866076]
+layout_mode = 2
+
+[node name="retry" type="Button" parent="CenterContainer/VBoxContainer/HBoxContainer" unique_id=1340668825]
+custom_minimum_size = Vector2(500, 200)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_gs1er")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_crpbr")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5iddo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3538q")
+text = "retry "
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/HBoxContainer" unique_id=1626423840]
+layout_mode = 2
+theme_override_constants/margin_left = 150
+theme_override_constants/margin_right = 150
+
+[node name="main menu" type="Button" parent="CenterContainer/VBoxContainer/HBoxContainer" unique_id=1370985888]
+custom_minimum_size = Vector2(500, 200)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_gs1er")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_u7fbn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0lalo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_m583f")
+text = "main menu"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/HBoxContainer/retry" to="." method="_on_retry_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/HBoxContainer/main menu" to="." method="_on_main_menu_pressed"]

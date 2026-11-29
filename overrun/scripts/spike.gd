@@ -5,6 +5,8 @@ $"../player/hud/hearts/HBoxContainer/Node2D2/heart2",
 $"../player/hud/hearts/HBoxContainer/Node2D3/heart3"]
 @onready var collision_shape = $CollisionShape2D2
 @onready var area2d_collision = $Area2D/CollisionShape2D
+var damagecooldown = 0.9
+
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body.is_in_group("players"):
@@ -23,7 +25,7 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 		print(get_tree(),"treeeee")
 		print(is_inside_tree(),"treeeee")
 		if Gamemanager.lives > 0:
-			await get_tree().create_timer(2).timeout
+			await get_tree().create_timer(damagecooldown).timeout
 			body.set_collision_layer_value(8, true)
 			#collision_shape.set_deferred("disabled", false)
 			#area2d_collision.set_deferred("disabled", false)

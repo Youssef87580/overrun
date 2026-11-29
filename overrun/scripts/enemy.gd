@@ -7,6 +7,9 @@ $"../../player/hud/hearts/HBoxContainer/Node2D3/heart3"]
 @onready var collision_shape = $CollisionShape2D
 @onready var area2d_collision = $Area2D/CollisionShape2D
 
+
+
+var damagecooldown = 0.9
 var gravity = 980.0
 var is_chasing = false
 var speed = 120
@@ -108,7 +111,7 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 			print(is_inside_tree(),"treeeee")
 			if Gamemanager.lives > 0:
 				var tree = get_tree()
-				await tree.create_timer(2.0).timeout
+				await tree.create_timer(damagecooldown).timeout
 				if is_inside_tree():
 					body.set_collision_layer_value(8, true)
 				#body.get_node("collision_shape2D").set_deferred("disabled", false)

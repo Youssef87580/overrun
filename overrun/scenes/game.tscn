@@ -6,8 +6,10 @@
 [ext_resource type="PackedScene" uid="uid://df8ycogr72d17" path="res://scenes/player2.tscn" id="4_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://bkfa7jodhgdp6" path="res://scenes/enemy.tscn" id="5_iywne"]
 [ext_resource type="Script" uid="uid://log3ulmiak27" path="res://scripts/fall_area.gd" id="6_p57ef"]
+[ext_resource type="PackedScene" uid="uid://bjw2pw6rykhuc" path="res://scenes/slime.tscn" id="7_trtic"]
 [ext_resource type="Script" uid="uid://dr81q0roe2ysl" path="res://scripts/gamemanager.gd" id="7_u5sy4"]
 [ext_resource type="PackedScene" uid="uid://b7xcubmvvm27s" path="res://scenes/get_trough.tscn" id="8_gee14"]
+[ext_resource type="PackedScene" uid="uid://bwa1sn8y66li8" path="res://scenes/ice_monster .tscn" id="8_ir15t"]
 [ext_resource type="PackedScene" uid="uid://c3nolbtylovga" path="res://scenes/gate.tscn" id="9_0tnpc"]
 [ext_resource type="PackedScene" uid="uid://ckfgwy51527ew" path="res://scenes/spike.tscn" id="10_vtaks"]
 [ext_resource type="PackedScene" uid="uid://btisak0qr21ph" path="res://scenes/chaindoor.tscn" id="11_dinhu"]
@@ -89,6 +91,57 @@ position = Vector2(2404, 547)
 
 [node name="Enemy11" parent="enemies" unique_id=415140271 instance=ExtResource("5_iywne")]
 position = Vector2(855, 472)
+
+[node name="Enemy12" parent="enemies" unique_id=644603512 instance=ExtResource("7_trtic")]
+position = Vector2(1037, 475)
+
+[node name="Enemy13" parent="enemies" unique_id=1153515981 instance=ExtResource("7_trtic")]
+position = Vector2(1261, 464)
+
+[node name="Enemy14" parent="enemies" unique_id=1367661771 instance=ExtResource("7_trtic")]
+position = Vector2(1600, 465)
+
+[node name="Enemy15" parent="enemies" unique_id=1816155977 instance=ExtResource("7_trtic")]
+position = Vector2(2095, 481)
+
+[node name="Enemy16" parent="enemies" unique_id=1305357911 instance=ExtResource("7_trtic")]
+position = Vector2(2551, 477)
+
+[node name="Enemy17" parent="enemies" unique_id=942264440 instance=ExtResource("7_trtic")]
+position = Vector2(1568, 647)
+
+[node name="Enemy18" parent="enemies" unique_id=684251116 instance=ExtResource("7_trtic")]
+position = Vector2(1801, 646)
+
+[node name="Enemy19" parent="enemies" unique_id=327017643 instance=ExtResource("8_ir15t")]
+position = Vector2(3389, 513)
+
+[node name="Enemy20" parent="enemies" unique_id=1137145336 instance=ExtResource("8_ir15t")]
+position = Vector2(3580, 491)
+
+[node name="Enemy21" parent="enemies" unique_id=223667430 instance=ExtResource("8_ir15t")]
+position = Vector2(3873, 471)
+
+[node name="Enemy22" parent="enemies" unique_id=533431973 instance=ExtResource("8_ir15t")]
+position = Vector2(2854, 540)
+
+[node name="Enemy23" parent="enemies" unique_id=242833843 instance=ExtResource("8_ir15t")]
+position = Vector2(3039, 537)
+
+[node name="Enemy24" parent="enemies" unique_id=91498128 instance=ExtResource("8_ir15t")]
+position = Vector2(3293, 518)
+
+[node name="Enemy25" parent="enemies" unique_id=284106544 instance=ExtResource("8_ir15t")]
+position = Vector2(4361, 627)
+
+[node name="Enemy26" parent="enemies" unique_id=59036939 instance=ExtResource("8_ir15t")]
+position = Vector2(4665, 634)
+
+[node name="Enemy27" parent="enemies" unique_id=1296192701 instance=ExtResource("8_ir15t")]
+position = Vector2(4545, 624)
+
+[node name="Enemy28" parent="enemies" unique_id=774366405 instance=ExtResource("7_trtic")]
+position = Vector2(4925, 658)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=262043097]
 position = Vector2(998, 2099)
@@ -222,10 +275,10 @@ scale = Vector2(4.6647387, 4.1698847)
 texture = ExtResource("11_kvpfn")
 
 [node name="Panel" type="Panel" parent="." unique_id=1967548504]
-offset_left = -529.0
-offset_top = -1005.0
-offset_right = 7278.0
-offset_bottom = 2892.0
+offset_left = -468.0
+offset_top = -1000.0
+offset_right = 7339.0
+offset_bottom = 2897.0
 
 [node name="Area2D2" type="Area2D" parent="." unique_id=818321477]
 position = Vector2(5480, 622)
@@ -234,6 +287,18 @@ script = ExtResource("13_kvuet")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=373514058]
 position = Vector2(1, -7)
 shape = SubResource("RectangleShape2D_hn8rt")
+
+[node name="Enemy" parent="." unique_id=1887233397 instance=ExtResource("7_trtic")]
+position = Vector2(4468, 568)
+
+[node name="Enemy2" parent="." unique_id=1050767209 instance=ExtResource("5_iywne")]
+position = Vector2(5359, 673)
+
+[node name="Enemy3" parent="." unique_id=1913804514 instance=ExtResource("5_iywne")]
+position = Vector2(5154, 665)
+
+[node name="Enemy4" parent="." unique_id=886288648 instance=ExtResource("8_ir15t")]
+position = Vector2(5237, 658)
 
 [connection signal="pressed" from="button" to="gate" method="_open"]
 [connection signal="released" from="button" to="gate" method="_close"]

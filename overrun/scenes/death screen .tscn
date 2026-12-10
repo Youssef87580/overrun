@@ -78,6 +78,7 @@ corner_detail = 5
 script = ExtResource("1_crpbr")
 
 [node name="texturerect" type="TextureRect" parent="." unique_id=434404349]
+modulate = Color(1, 1, 1, 0.37254903)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0

@@ -126,7 +126,6 @@ func _on_chasing_area_body_entered(body: Node2D) -> void:
 	if body.name == "player2":
 		player2 = body
 
-
 func _on_chasing_area_body_exited(body: Node2D) -> void:
 	if body.name == "player":
 		player = null
@@ -135,7 +134,6 @@ func _on_chasing_area_body_exited(body: Node2D) -> void:
 	if body.name == "player" or body.name == "player2":
 		if player == null or player2 == null:
 			is_chasing = false
-
 
 func _on_area_2d_2_body_entered(body: Node2D) -> void:
 	if !body.is_in_group("players") and is_on_floor():

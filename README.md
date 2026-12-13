@@ -64,7 +64,7 @@ for p1
 - move right: D
 - flip gravity: S (make up down and down up)
 - spawn clone: C (spawn a clone for example to jump on its head or press a button)
-- phase shift: E (some tiles are purple which indicates the ability to phase throw them)
+- phase shift: E (some tiles are purple which indicates the ability to phase through them)
 - dash: Q (go weeeeeee)
 
 for p2

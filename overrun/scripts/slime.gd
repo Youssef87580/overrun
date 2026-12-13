@@ -141,4 +141,3 @@ func _on_area_2d_2_body_entered(body: Node2D) -> void:
 	if !body.is_in_group("players") and is_on_floor():
 		$AnimatedSprite2D.play()
 		velocity.y = -9.8 * 35
-		$Timer.start()
